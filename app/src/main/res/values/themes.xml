@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.HealthTracker" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@color/purple_700</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+</resources>
